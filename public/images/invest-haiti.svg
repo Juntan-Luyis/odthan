@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d4d"/><stop offset=".45" stop-color="#c2410c"/><stop offset=".75" stop-color="#f59e0b"/><stop offset="1" stop-color="#fde68a"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e5a8a"/><stop offset="1" stop-color="#06304f"/></linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5d4a"/><stop offset="1" stop-color="#0f3d33"/></linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14412f"/><stop offset="1" stop-color="#0a2a20"/></linearGradient>
+    <style>.sun{animation:rise 9s ease-out both}@keyframes rise{from{transform:translateY(40px);opacity:.6}to{transform:none;opacity:1}}@media (prefers-reduced-motion:reduce){.sun{animation:none}}</style>
+  </defs>
+  <rect width="1200" height="700" fill="url(#d)"/>
+  <g class="sun"><circle cx="760" cy="330" r="150" fill="#fff7d1" opacity=".35"/><circle cx="760" cy="330" r="92" fill="#fffbe6"/></g>
+  <path d="M0 430 C140 380 260 420 380 360 C500 300 590 380 700 350 C820 320 900 270 1010 320 C1090 355 1150 330 1200 350 L1200 700 L0 700Z" fill="url(#m1)"/>
+  <path d="M0 500 C160 440 300 500 470 450 C640 400 760 480 920 440 C1040 410 1120 450 1200 430 L1200 700 L0 700Z" fill="url(#m2)"/>
+  <rect y="560" width="1200" height="140" fill="url(#sea)"/>
+  <g stroke="#fff" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"><path d="M640 590h160M700 612h90M610 636h210"/></g>
+  <!-- grue + chantier : symbole de construction -->
+  <g stroke="#0b1d4d" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M160 560V300M160 300h210M160 330l90-30M370 300v70"/><path d="M160 560l-26 0M160 560l26 0"/></g>
+  <rect x="352" y="370" width="36" height="22" fill="#e10d0d"/>
+  <g fill="#0b1d4d" opacity=".9"><rect x="250" y="470" width="70" height="90"/><rect x="330" y="500" width="60" height="60"/></g>
+</svg>
